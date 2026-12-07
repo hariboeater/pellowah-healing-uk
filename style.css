@@ -185,3 +185,20 @@ header .official-brand .brand-name{font:25px/1.15 'Libre Caslon Display',Georgia
 /* Restore the simple cream Discover opening. */
 .discover-page .discover-moon-hero{max-width:1200px;margin:auto;padding:55px 8% 45px}
 @media(max-width:700px){.discover-page .discover-moon-hero{padding:40px 6% 30px}}
+
+/* Give the six possibilities room to breathe within the original palette. */
+.discover-page .change-possibilities .section-top{margin-bottom:32px}
+.discover-page .change-possibilities .change-intro{max-width:760px;font-size:18px;line-height:1.75}
+.change-possibilities .change-invitation{color:var(--muted);margin:24px 0 0}
+.discover-page .change-possibilities .change-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:24px 0 38px}
+.discover-page .change-possibilities .change-grid article{min-width:0;padding:32px 28px 28px;border:1px solid rgba(122,126,110,.18);border-top:2px solid #b5a57d;background:#f3f0e9}
+.change-possibilities .change-grid h3{font-size:clamp(29px,2.8vw,38px);line-height:1.12;letter-spacing:-.5px;margin-bottom:20px}
+.change-possibilities .change-grid p{font-size:16px;line-height:1.75;margin:0}
+.change-possibilities .change-closing{max-width:760px;border-left:2px solid #b5a57d;padding-left:24px;font-size:18px;line-height:1.75;color:var(--ink)}
+.change-possibilities .change-care-note{max-width:760px;margin:24px 0 0;color:var(--muted);font-size:14px;line-height:1.7}
+@media(min-width:701px) and (max-width:1000px){.discover-page .change-possibilities .change-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.discover-page .change-possibilities .change-grid{grid-template-columns:minmax(0,1fr);gap:16px;margin-bottom:30px}.discover-page .change-possibilities .change-grid article{padding:28px 24px}.change-possibilities .change-grid h3{font-size:34px;margin-bottom:16px}.discover-page .change-possibilities .change-intro,.change-possibilities .change-closing{font-size:17px}.change-possibilities .change-closing{padding-left:20px}}
+
+/* Make the fuller Pellowah and Reiki comparison easy to browse. */
+.discover-reiki .reiki-copy h3{font-size:30px;line-height:1.15;letter-spacing:-.4px;margin:32px 0 18px}
+.discover-reiki .reiki-copy .lead{margin-bottom:28px}
